@@ -5,7 +5,7 @@
 Run the following command in your terminal:
 
 ```bash
-npm install express mongodb cors
+yarn install
 ```
 
 ---

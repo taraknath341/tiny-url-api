@@ -1,17 +1,18 @@
 {
-  "name": "tiny-url",
+  "name": "tiny-url-api",
   "version": "1.0.0",
   "description": "",
-  "license": "ISC",
+  "license": "MIT",
   "author": "Taraknath Karan",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node --env-file=.env src/index.js",
+    "dev": "node --watch --env-file=.env src/index.js"
   },
   "dependencies": {
-    "cors": "^2.8.6",
-    "express": "^5.2.1",
-    "mongodb": "^7.1.0"
+    "cors": "2.8.6",
+    "express": "5.2.1",
+    "mongodb": "7.1.0"
   }
 }
